@@ -1,0 +1,11 @@
+D:\LapTrinhNet\ListView\ListView\bin\Debug\ListView.exe.config
+D:\LapTrinhNet\ListView\ListView\bin\Debug\ListView.exe
+D:\LapTrinhNet\ListView\ListView\bin\Debug\ListView.pdb
+D:\LapTrinhNet\ListView\ListView\obj\Debug\ListView.csproj.AssemblyReference.cache
+D:\LapTrinhNet\ListView\ListView\obj\Debug\ListView.Form1.resources
+D:\LapTrinhNet\ListView\ListView\obj\Debug\ListView.Properties.Resources.resources
+D:\LapTrinhNet\ListView\ListView\obj\Debug\ListView.csproj.GenerateResource.cache
+D:\LapTrinhNet\ListView\ListView\obj\Debug\ListView.csproj.CoreCompileInputs.cache
+D:\LapTrinhNet\ListView\ListView\obj\Debug\ListView.exe
+D:\LapTrinhNet\ListView\ListView\obj\Debug\ListView.pdb
+D:\LapTrinhNet\ListView\ListView\obj\Debug\ListView.main.resources
